@@ -1,1 +1,6 @@
-Welcome to the coder_cooperative_talks wiki!
+[[Week 0005 - "Editor Edification"|Week0005]]
+Week 0004 - 
+Week 0003 - 
+Week 0002 - 
+Week 0001 - 
+Week 0000 - 
