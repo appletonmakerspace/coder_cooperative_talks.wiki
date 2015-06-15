@@ -1,0 +1,1 @@
+This week (Monday 6/15 7pm-9pm) (without invoking a religious war) let's spend the first half discussing merits and annoyances of our most oft-used text editors! 
